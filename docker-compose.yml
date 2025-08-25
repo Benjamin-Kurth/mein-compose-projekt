@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8080" # Geänderter Host-Port von 8080 auf 8000
+    depends_on:
+      - redis
+  redis:
+    image: "redis:7.2.5-alpine"
